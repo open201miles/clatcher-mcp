@@ -58,12 +58,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ellmos-ai/ellmos-clatcher-mcp.git"
+    "url": "git+https://github.com/open201miles/clatcher-mcp.git"
   },
   "bugs": {
-    "url": "https://github.com/ellmos-ai/ellmos-clatcher-mcp/issues"
+    "url": "https://github.com/open201miles/clatcher-mcp/issues"
   },
-  "homepage": "https://github.com/ellmos-ai/ellmos-clatcher-mcp#readme",
+  "homepage": "https://github.com/open201miles/clatcher-mcp#readme",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
     "adm-zip": "^0.6.1",

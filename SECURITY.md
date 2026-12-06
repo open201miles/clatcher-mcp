@@ -51,7 +51,7 @@ All modifying tools enforce a strict **dry-run default** (`dry_run: true`). Muta
 
 If you discover a security vulnerability or unexpected behavioral bypass in `ellmos-clatcher-mcp`, please report it responsibly:
 - **Email**: [security@ellmos.ai](mailto:security@ellmos.ai), [security@open-bricks.org](mailto:security@open-bricks.org), [support@lukasgeiger.com](mailto:support@lukasgeiger.com), or [lukas@open-bricks.org](mailto:lukas@open-bricks.org)
-- **GitHub**: [GitHub Security Advisories](https://github.com/ellmos-ai/ellmos-clatcher-mcp/security/advisories)
+- **GitHub**: [GitHub Security Advisories](https://github.com/open201miles/clatcher-mcp/security/advisories)
 
 We commit to acknowledging receipt within 48 hours, providing a structured vulnerability triage within 5 business days, and releasing an official patch or remediation within 30 calendar days for confirmed vulnerabilities (`INV-SLA-10`).
 
@@ -109,7 +109,7 @@ Alle modifizierenden Werkzeuge erzwingen standardmäßig einen **Dry-Run-Modus**
 
 Sollten Sie eine Sicherheitslücke oder unerwartetes Verhalten in `ellmos-clatcher-mcp` feststellen, melden Sie diese bitte verantwortungsvoll an:
 - **E-Mail**: [security@ellmos.ai](mailto:security@ellmos.ai), [security@open-bricks.org](mailto:security@open-bricks.org), [support@lukasgeiger.com](mailto:support@lukasgeiger.com) oder [lukas@open-bricks.org](mailto:lukas@open-bricks.org)
-- **GitHub**: [GitHub Security Advisories](https://github.com/ellmos-ai/ellmos-clatcher-mcp/security/advisories)
+- **GitHub**: [GitHub Security Advisories](https://github.com/open201miles/clatcher-mcp/security/advisories)
 
 Wir bestätigen den Eingang von Sicherheitsmeldungen innerhalb von maximal 48 Stunden, liefern eine strukturierte Triage-Bewertung innerhalb von 5 Werktagen und stellen für bestätigte Sicherheitslücken innerhalb von 30 Kalendertagen eine offizielle Behebung oder einen Patch bereit (`INV-SLA-10`).
 

@@ -1,7 +1,7 @@
 ================================================================================
 ELLMOS-CLATCHER-MCP - MARKETING, DISCOVERABILITY & ECOSYSTEM LOG
 ================================================================================
-Repository:        ellmos-ai/ellmos-clatcher-mcp
+Repository:        open201miles/clatcher-mcp
 Working Directory: C:\_Local_DEV\repos\ellmos-clatcher-mcp
 Version:           1.0.17 (Pfad A Hygiene, Bilingual CONTRIBUTING, Level 1 SBOM Re-Audit & Multi-Host Lock Defense)
 Status:            Active / Production Ready (Public Open-Source MCP Server)
@@ -221,7 +221,7 @@ HISTORISCHES AUDIT-PROTOKOLL
 ================================================================================
 # MARKETING-LOG: ellmos-clatcher-mcp (Pfad B)
 Stand: 2026-09-09
-Repository: ellmos-ai/ellmos-clatcher-mcp
+Repository: open201miles/clatcher-mcp
 Kanonischer Klon: C:\_Local_DEV\repos\ellmos-clatcher-mcp
 Rolle: Lokales MCP-Hilfswerkzeug-Toolkit für Datei-Reparatur, Kodierungsnormalisierung, Formatkonvertierung, Duplikaterkennung und Batch-Operationen
 

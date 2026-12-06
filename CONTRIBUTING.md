@@ -7,7 +7,7 @@
 <a id="english"></a>
 ## English
 
-Thank you for your interest in contributing to **ellmos-clatcher-mcp** (`ellmos-ai/ellmos-clatcher-mcp`), the local-first Model Context Protocol (MCP) utility toolkit extending AI coding agents with reliable file repair, encoding normalization, format conversion, duplicate detection, batch operations, and archive handling.
+Thank you for your interest in contributing to **ellmos-clatcher-mcp** (`open201miles/clatcher-mcp`), the local-first Model Context Protocol (MCP) utility toolkit extending AI coding agents with reliable file repair, encoding normalization, format conversion, duplicate detection, batch operations, and archive handling.
 
 ### 1. Architectural Principles & 10 Governance Invariants
 
@@ -30,7 +30,7 @@ In accordance with our repository architecture (Plan D), the canonical local git
 
 ```bash
 # Clone the canonical repository
-git clone https://github.com/ellmos-ai/ellmos-clatcher-mcp.git
+git clone https://github.com/open201miles/clatcher-mcp.git
 cd ellmos-clatcher-mcp
 
 # Install dependencies
@@ -70,7 +70,7 @@ Please report security issues privately:
 <a id="deutsch"></a>
 ## Deutsch
 
-Vielen Dank für dein Interesse an einer Mitwirkung bei **ellmos-clatcher-mcp** (`ellmos-ai/ellmos-clatcher-mcp`), dem lokalen Model Context Protocol (MCP) Hilfswerkzeug-Toolkit, das KI-Coding-Agenten um zuverlässige Dateireparatur, Zeichensatz-Normalisierung, Formatkonvertierung, Duplikaterkennung, Batch-Operationen und Archivverwaltung erweitert.
+Vielen Dank für dein Interesse an einer Mitwirkung bei **ellmos-clatcher-mcp** (`open201miles/clatcher-mcp`), dem lokalen Model Context Protocol (MCP) Hilfswerkzeug-Toolkit, das KI-Coding-Agenten um zuverlässige Dateireparatur, Zeichensatz-Normalisierung, Formatkonvertierung, Duplikaterkennung, Batch-Operationen und Archivverwaltung erweitert.
 
 ### 1. Architektur-Prinzipien & 10 Governance-Invarianten
 
@@ -93,7 +93,7 @@ Gemäß unserer Architektur (Plan D) bildet das lokale Git-Repository die allein
 
 ```bash
 # Kanonischen Klon verwenden
-git clone https://github.com/ellmos-ai/ellmos-clatcher-mcp.git
+git clone https://github.com/open201miles/clatcher-mcp.git
 cd ellmos-clatcher-mcp
 
 # Abhängigkeiten installieren
