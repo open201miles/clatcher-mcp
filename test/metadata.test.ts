@@ -36,16 +36,16 @@ describe("metadata consistency", () => {
   // Deliberately no hard-coded "expected" table rows: the previous version of this test
   // pinned FileCommander at 47 while the sibling had long since shipped 50, so the suite
   // actively defended a wrong number and would have gone red on the correction.
-  const SIBLING_TOOL_COUNTS: Record<string, number> = {
-    "ellmos-filecommander-mcp": 50,
-    "ellmos-codecommander-mcp": 22,
-    "ellmos-clatcher-mcp": 12,
-    "n8n-manager-mcp": 19,
-    "ellmos-controlcenter-mcp": 34,
-    "ellmos-homebase-mcp": 51,
-    "ellmos-servercommander-mcp": 8,
-    "ellmos-blender-use-mcp": 4,
-    "open-compute-mcp": 16,
+  const SIBLING_TOOL_COUNTS: Record<string, { tools: number; repo: string }> = {
+    "ellmos-filecommander-mcp": { tools: 50, repo: "filecommander-mcp" },
+    "ellmos-codecommander-mcp": { tools: 22, repo: "codecommander-mcp" },
+    "ellmos-clatcher-mcp": { tools: 12, repo: "clatcher-mcp" },
+    "n8n-manager-mcp": { tools: 19, repo: "n8n-manager-mcp" },
+    "ellmos-controlcenter-mcp": { tools: 34, repo: "controlcenter-mcp" },
+    "ellmos-homebase-mcp": { tools: 51, repo: "homebase-mcp" },
+    "ellmos-servercommander-mcp": { tools: 8, repo: "servercommander-mcp" },
+    "ellmos-blender-use-mcp": { tools: 4, repo: "blender-use-mcp" },
+    "open-compute-mcp": { tools: 16, repo: "open-compute-mcp" },
   };
 
   it("keeps sibling tool counts synchronized across documentation files", () => {
@@ -58,10 +58,10 @@ describe("metadata consistency", () => {
       return match ? Number(match[1]) : null;
     };
 
-    // llms.txt lines: - [<repo>](...): <description> (<count> tools[, alpha])
-    const llmsEntry = (contents: string, repo: string): number | null => {
+    // llms.txt lines: - [<name>](https://github.com/<org>/<repo>): <description> (<count> tools[, alpha])
+    const llmsEntry = (contents: string, name: string, repo: string): number | null => {
       const pattern = new RegExp(
-        `\\[${repo}\\]\\(https://github\\.com/[^)]+\\):[^\\n]*?\\((\\d+) tools`,
+        `\\[${name}\\]\\(https://github\\.com/[^/]+/${repo}\\):[^\\n]*?\\((\\d+) tools`,
       );
       const match = contents.match(pattern);
       return match ? Number(match[1]) : null;
@@ -71,19 +71,21 @@ describe("metadata consistency", () => {
     const readmeDe = readRepoFile("README_de.md");
     const llms = readRepoFile("llms.txt");
 
-    for (const [repo, expectedCount] of Object.entries(SIBLING_TOOL_COUNTS)) {
-      expect(readmeRow(readme, repo), `README.md must list ${repo} with a tool count`).toBe(
+    for (const [name, { tools: expectedCount, repo }] of Object.entries(SIBLING_TOOL_COUNTS)) {
+      expect(readmeRow(readme, repo), `README.md must list ${name} (${repo}) with a tool count`).toBe(
         expectedCount,
       );
-      expect(readmeRow(readmeDe, repo), `README_de.md must list ${repo} with a tool count`).toBe(
-        expectedCount,
-      );
+      expect(
+        readmeRow(readmeDe, repo),
+        `README_de.md must list ${name} (${repo}) with a tool count`,
+      ).toBe(expectedCount);
       // llms.txt lists the *siblings*; this server itself is described in the headline
       // paragraph instead of the sibling list, so it has no entry there.
-      if (repo !== "ellmos-clatcher-mcp") {
-        expect(llmsEntry(llms, repo), `llms.txt must list ${repo} with a tool count`).toBe(
-          expectedCount,
-        );
+      if (name !== "ellmos-clatcher-mcp") {
+        expect(
+          llmsEntry(llms, name, repo),
+          `llms.txt must list ${name} (${repo}) with a tool count`,
+        ).toBe(expectedCount);
       }
     }
   });
