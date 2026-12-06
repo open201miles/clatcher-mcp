@@ -1,6 +1,6 @@
 # Third-Party Licenses & Software Inventory
 
-- **Repository:** `ellmos-ai/ellmos-clatcher-mcp`
+- **Repository:** `open201miles/clatcher-mcp`
 - **Version:** `1.0.17`
 - **Audit Date:** `2026-10-08`
 - **License Status:** `100% Permissive Open Source (0 AGPL, 0 Copyleft, 0 Cloud Telemetry)`

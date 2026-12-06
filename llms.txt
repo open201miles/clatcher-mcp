@@ -8,44 +8,44 @@ All destructive tools default to dry-run mode -- writes require explicit `dry_ru
 
 ## Docs
 
-- [README (English)](https://github.com/ellmos-ai/ellmos-clatcher-mcp/blob/main/README.md): Tools overview, installation, family context
-- [README (Deutsch)](https://github.com/ellmos-ai/ellmos-clatcher-mcp/blob/main/README_de.md): German version
-- [README (Español)](https://github.com/ellmos-ai/ellmos-clatcher-mcp/blob/main/README_es.md): Spanish documentation edition
-- [CONTRIBUTING.md](https://github.com/ellmos-ai/ellmos-clatcher-mcp/blob/main/CONTRIBUTING.md): Bilingual contribution guidelines and 10 runtime invariants
-- [NOTICE](https://github.com/ellmos-ai/ellmos-clatcher-mcp/blob/main/NOTICE): Formal copyright attribution (Lukas Geiger, ellmos-ai, open-bricks)
-- [THIRD_PARTY_LICENSES.md](https://github.com/ellmos-ai/ellmos-clatcher-mcp/blob/main/THIRD_PARTY_LICENSES.md): Audited permissive dependencies (100% MIT/BSD/Apache, 0 AGPL, Level 1 SBOM)
-- [THIRD_PARTY_LICENSES.txt](https://github.com/ellmos-ai/ellmos-clatcher-mcp/blob/main/THIRD_PARTY_LICENSES.txt): Level 1 SBOM plain-text companion and runtime invariants
-- [MARKETING-LOG.txt](https://github.com/ellmos-ai/ellmos-clatcher-mcp/blob/main/MARKETING-LOG.txt): Personas, comparative matrix & 10 runtime invariants
-- [SECURITY.md](https://github.com/ellmos-ai/ellmos-clatcher-mcp/blob/main/SECURITY.md): Bilingual security policy, local-first & dry-run invariants, § 521 BGB disclaimer
-- [CHANGELOG.md](https://github.com/ellmos-ai/ellmos-clatcher-mcp/blob/main/CHANGELOG.md): Release notes and evolution history
-- [server.json](https://github.com/ellmos-ai/ellmos-clatcher-mcp/blob/main/server.json): MCP Registry metadata for `io.github.ellmos-ai/ellmos-clatcher-mcp`
-- [glama.json](https://github.com/ellmos-ai/ellmos-clatcher-mcp/blob/main/glama.json): Glama MCP ecosystem manifest
-- [LICENSE](https://github.com/ellmos-ai/ellmos-clatcher-mcp/blob/main/LICENSE): MIT license text
+- [README (English)](https://github.com/open201miles/clatcher-mcp/blob/main/README.md): Tools overview, installation, family context
+- [README (Deutsch)](https://github.com/open201miles/clatcher-mcp/blob/main/README_de.md): German version
+- [README (Español)](https://github.com/open201miles/clatcher-mcp/blob/main/README_es.md): Spanish documentation edition
+- [CONTRIBUTING.md](https://github.com/open201miles/clatcher-mcp/blob/main/CONTRIBUTING.md): Bilingual contribution guidelines and 10 runtime invariants
+- [NOTICE](https://github.com/open201miles/clatcher-mcp/blob/main/NOTICE): Formal copyright attribution (Lukas Geiger, ellmos-ai, open-bricks)
+- [THIRD_PARTY_LICENSES.md](https://github.com/open201miles/clatcher-mcp/blob/main/THIRD_PARTY_LICENSES.md): Audited permissive dependencies (100% MIT/BSD/Apache, 0 AGPL, Level 1 SBOM)
+- [THIRD_PARTY_LICENSES.txt](https://github.com/open201miles/clatcher-mcp/blob/main/THIRD_PARTY_LICENSES.txt): Level 1 SBOM plain-text companion and runtime invariants
+- [MARKETING-LOG.txt](https://github.com/open201miles/clatcher-mcp/blob/main/MARKETING-LOG.txt): Personas, comparative matrix & 10 runtime invariants
+- [SECURITY.md](https://github.com/open201miles/clatcher-mcp/blob/main/SECURITY.md): Bilingual security policy, local-first & dry-run invariants, § 521 BGB disclaimer
+- [CHANGELOG.md](https://github.com/open201miles/clatcher-mcp/blob/main/CHANGELOG.md): Release notes and evolution history
+- [server.json](https://github.com/open201miles/clatcher-mcp/blob/main/server.json): MCP Registry metadata for `io.github.ellmos-ai/ellmos-clatcher-mcp`
+- [glama.json](https://github.com/open201miles/clatcher-mcp/blob/main/glama.json): Glama MCP ecosystem manifest
+- [LICENSE](https://github.com/open201miles/clatcher-mcp/blob/main/LICENSE): MIT license text
 - [npm package](https://www.npmjs.com/package/ellmos-clatcher-mcp): Published artifact
 
 ## ellmos MCP family (sibling servers)
 
-- [ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp): Filesystem, process management, interactive sessions (50 tools)
-- [ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp): Code analysis, AST parsing, import management (22 tools)
-- [n8n-manager-mcp](https://github.com/ellmos-ai/n8n-manager-mcp): n8n workflow management via MCP (19 tools)
-- [ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp): MCP stack discovery, profile management, control plane (34 tools)
-- [ellmos-homebase-mcp](https://github.com/ellmos-ai/ellmos-homebase-mcp): LLM memory, knowledge, state, routing, and orchestration (51 tools, alpha)
-- [ellmos-servercommander-mcp](https://github.com/ellmos-ai/ellmos-servercommander-mcp): Server operations: deploy dry-runs, mail status, log analysis, health checks (8 tools, alpha)
-- [ellmos-blender-use-mcp](https://github.com/ellmos-ai/ellmos-blender-use-mcp): Headless Blender asset QA and FBX reimport verification (4 tools, alpha)
-- [open-compute-mcp](https://github.com/ellmos-ai/open-compute-mcp): Model-agnostic computer use: capture, safety-gated actions, Windows UIA (16 tools, alpha)
+- [ellmos-filecommander-mcp](https://github.com/open201miles/filecommander-mcp): Filesystem, process management, interactive sessions (50 tools)
+- [ellmos-codecommander-mcp](https://github.com/open201miles/codecommander-mcp): Code analysis, AST parsing, import management (22 tools)
+- [n8n-manager-mcp](https://github.com/open201miles/n8n-manager-mcp): n8n workflow management via MCP (19 tools)
+- [ellmos-controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp): MCP stack discovery, profile management, control plane (34 tools)
+- [ellmos-homebase-mcp](https://github.com/open201miles/homebase-mcp): LLM memory, knowledge, state, routing, and orchestration (51 tools, alpha)
+- [ellmos-servercommander-mcp](https://github.com/open201miles/servercommander-mcp): Server operations: deploy dry-runs, mail status, log analysis, health checks (8 tools, alpha)
+- [ellmos-blender-use-mcp](https://github.com/open201miles/blender-use-mcp): Headless Blender asset QA and FBX reimport verification (4 tools, alpha)
+- [open-compute-mcp](https://github.com/open201miles/open-compute-mcp): Model-agnostic computer use: capture, safety-gated actions, Windows UIA (16 tools, alpha)
 
 ## Broader ellmos & open-bricks ecosystem
 
 - [BACH](https://github.com/ellmos-ai/bach): Full text-based OS for LLMs -- primary consumer of the MCP servers
 - [Rinnsal](https://github.com/ellmos-ai/rinnsal): Lightweight LLM agent infrastructure
-- [USMC](https://github.com/ellmos-ai/usmc): Shared memory primitive
+- [USMC](https://github.com/open201miles/usmc): Shared memory primitive
 - [file-bricks/ProFiler](https://github.com/file-bricks/ProFiler): Desktop multi-column workspace file manager
 - [doc-bricks/DokuZen](https://github.com/doc-bricks/DokuZen): Document converter, batch OCR, metadata sanitization
 - [dev-bricks/safe-start-for-codex](https://github.com/dev-bricks/safe-start-for-codex): Secure agent preflight bootstrap framework
 
 ## Optional
 
-- [GitHub Issues](https://github.com/ellmos-ai/ellmos-clatcher-mcp/issues): Bug reports and feature requests
+- [GitHub Issues](https://github.com/open201miles/clatcher-mcp/issues): Bug reports and feature requests
 - [Zombie Killer Tray](https://github.com/dev-bricks/zombie-killer-tray): Optional Windows tool for checking orphaned MCP processes. Clatcher is a configured candidate when launched through the supported `node_modules/ellmos-clatcher-mcp/dist/index.js` entrypoint; additional process and apply checks still apply.
 
 ## Audience

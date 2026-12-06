@@ -5,7 +5,7 @@
   "description": "Utility MCP server: JSON repair, encoding fixes, conversion, duplicates, batch rename, archives.",
   "version": "1.0.17",
   "repository": {
-    "url": "https://github.com/ellmos-ai/ellmos-clatcher-mcp",
+    "url": "https://github.com/open201miles/clatcher-mcp",
     "source": "github"
   },
   "packages": [
