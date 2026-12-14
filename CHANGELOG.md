@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 
 ## Unreleased
 
+### Security Contact Fallback (2026-12-14)
+- **Undeliverable contact addresses removed (`SECURITY.md`, `CONTRIBUTING.md`):** The retired security and maintainer mailboxes no longer deliver and private vulnerability reporting is not enabled for this repository. Reports go through GitHub Private Vulnerability Reporting; while that form is not enabled, a detail-free "Security contact request" issue is the fallback (EN/DE). There is no monitored security mailbox.
+- **Best-effort response targets:** The 48-hour / 5-business-day / 30-day times in `SECURITY.md` and `CONTRIBUTING.md` are now described as best-effort maintainer targets, not a contractual SLA. Contract assertions in `test/metadata.test.ts` cover the fallback and the absence of dead addresses (no new test case, test count unchanged). Older changelog entries stay historical.
+
 ### Repository Hygiene, Package Distribution Parity & CI Workflow Concurrency (Pfad A) (2026-11-08)
 - **Package Distribution Parity (`package.json`):** Included `README_es.md` in package `files` distribution manifest, ensuring Spanish documentation is packaged alongside English and German README editions.
 - **Workflow Concurrency Hardening (`.github/workflows/welcome.yml`):** Added scoped concurrency controls (`${{ github.workflow }}-${{ github.ref }}-${{ github.event.issue.number || github.event.pull_request.number }}`) and `cancel-in-progress: true` to prevent redundant overlapping executions on contributor events.

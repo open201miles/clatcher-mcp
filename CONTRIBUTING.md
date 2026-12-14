@@ -22,7 +22,7 @@ All contributions must strictly uphold our core architectural invariants:
 7. **Cryptographic Multi-Hash Integrity (`INV-CRYPTO-07`)**: Native collision-resistant digest calculation (SHA-256, MD5, SHA-1, SHA-512) for file verification and snapshot diffing.
 8. **Universal Multi-OS Parity (`INV-PLATFORM-08`)**: Universal parity across Linux, Windows, and macOS with native line endings and path handling.
 9. **Fail-Closed Argument Validation (`INV-VALIDATION-09`)**: All tool calls are validated against strict Zod runtime schemas before execution. Missing or malformed parameters fail closed immediately.
-10. **Binding 30d Remediation SLA (`INV-SLA-10`)**: Structured status receipts with diff previews, binding 48-hour response confirmation, 5 business days triage assessment, and 30 calendar days remediation SLA.
+10. **30d Remediation SLA target (`INV-SLA-10`)**: Structured status receipts with diff previews, a 48-hour response confirmation target, 5 business days triage assessment, and 30 calendar days remediation SLA target (best-effort maintainer targets, not a contractual guarantee).
 
 ### 2. Plan D Local Development Workflow
 
@@ -62,8 +62,8 @@ This software is provided free of charge as open-source software under the MIT L
 ### 6. Security Contact & Vulnerability Reporting
 
 Please report security issues privately:
-- Maintainer & Security Team: [security@ellmos.ai](mailto:security@ellmos.ai), [security@open-bricks.org](mailto:security@open-bricks.org), [support@lukasgeiger.com](mailto:support@lukasgeiger.com), [lukas@open-bricks.org](mailto:lukas@open-bricks.org)
-- Adhere to the 48h Security Response SLA (`INV-SLA-10`) as detailed in [SECURITY.md](SECURITY.md).
+- Maintainer & Security Team: [GitHub Private Vulnerability Reporting](https://github.com/open201miles/clatcher-mcp/security/advisories/new); while that form is not enabled, use the detail-free fallback described in [SECURITY.md](SECURITY.md). There is no monitored security mailbox.
+- Follow the 48h Security Response SLA (`INV-SLA-10`) targets (best effort) as detailed in [SECURITY.md](SECURITY.md).
 
 ---
 
@@ -85,7 +85,7 @@ Alle Beiträge müssen unsere verbindlichen Kern-Invarianten strikt einhalten:
 7. **Kryptografische Multi-Hash-Integrität (`INV-CRYPTO-07`)**: Native kollisionsresistente Prüfsummenberechnung (SHA-256, MD5, SHA-1, SHA-512) für Dateiverifikation und Snapshot-Vergleiche.
 8. **Universelle Plattform-Parität (`INV-PLATFORM-08`)**: Vollständige Plattformparität über Linux, Windows und macOS mit nativer Zeilenumbruch- und Pfadbehandlung.
 9. **Fail-Closed Argumentvalidierung (`INV-VALIDATION-09`)**: Alle Werkzeugaufrufe werden vor der Ausführung gegen strikte Zod-Laufzeitschemata geprüft. Ungültige Argumente schlagen sofort fehlgeschlossen fehl.
-10. **Verbindliche 30-Tage Behebungszusage (`INV-SLA-10`)**: Strukturierte Quittungen mit Diff-Vorschau, verbindliche 48-Stunden-Erstantwort, 5-Werktage-Triage und 30-Kalendertage-Behebungszusage für Sicherheitsmeldungen.
+10. **30-Tage-Behebungsziel (`INV-SLA-10`)**: Strukturierte Quittungen mit Diff-Vorschau, angestrebte 48-Stunden-Erstantwort, 5-Werktage-Triage und 30-Kalendertage-Behebungsziel für Sicherheitsmeldungen (Best-Effort-Ziele der Maintainer, keine vertragliche Zusage).
 
 ### 2. Plan D Lokaler Entwicklungsworkflow
 
@@ -125,5 +125,5 @@ Diese Software wird unentgeltlich als Open-Source-Software unter der MIT-Lizenz 
 ### 6. Sicherheitskontakt & Meldung von Schwachstellen
 
 Sicherheitsrelevante Hinweise bitte vertraulich einreichen an:
-- Maintainer & Sicherheitsteam: [security@ellmos.ai](mailto:security@ellmos.ai), [security@open-bricks.org](mailto:security@open-bricks.org), [support@lukasgeiger.com](mailto:support@lukasgeiger.com), [lukas@open-bricks.org](mailto:lukas@open-bricks.org)
-- Einhaltung der verbindlichen 48h-Reaktions-SLA (`INV-SLA-10`) gemäß [SECURITY.md](SECURITY.md).
+- Maintainer & Sicherheitsteam: [GitHub Private Vulnerability Reporting](https://github.com/open201miles/clatcher-mcp/security/advisories/new); solange dieses Formular nicht aktiviert ist, gilt der detailfreie Ausweichweg aus [SECURITY.md](SECURITY.md). Es gibt kein überwachtes Sicherheitspostfach.
+- 48h-Reaktionsziel (`INV-SLA-10`, Best Effort) gemäß [SECURITY.md](SECURITY.md).
