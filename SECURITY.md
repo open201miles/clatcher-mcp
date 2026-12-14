@@ -2,7 +2,7 @@
 
 [English](#english) | [Deutsch](#deutsch)
 
-> **Last Updated / Zuletzt aktualisiert:** 2026-10-08 | **SLA:** 48 hours acknowledgment, 5 business days triage, 30 calendar days remediation SLA / 48 Stunden Eingangsbestätigung, 5 Werktage Triage, 30 Kalendertage Behebungszusage
+> **Last Updated / Zuletzt aktualisiert:** 2026-12-14 | **Response targets (best effort):** 48 hours acknowledgment, 5 business days triage, 30 calendar days remediation target / **Reaktionsziele (Best Effort):** 48 Stunden Eingangsbestätigung, 5 Werktage Triage, 30 Kalendertage Behebungsziel
 
 ---
 
@@ -50,10 +50,11 @@ All modifying tools enforce a strict **dry-run default** (`dry_run: true`). Muta
 ### Reporting Vulnerabilities
 
 If you discover a security vulnerability or unexpected behavioral bypass in `ellmos-clatcher-mcp`, please report it responsibly:
-- **Email**: [security@ellmos.ai](mailto:security@ellmos.ai), [security@open-bricks.org](mailto:security@open-bricks.org), [support@lukasgeiger.com](mailto:support@lukasgeiger.com), or [lukas@open-bricks.org](mailto:lukas@open-bricks.org)
-- **GitHub**: [GitHub Security Advisories](https://github.com/open201miles/clatcher-mcp/security/advisories)
+- **GitHub**: [GitHub Security Advisories - Private Vulnerability Reporting](https://github.com/open201miles/clatcher-mcp/security/advisories/new)
+- **Fallback if the link above shows no reporting form** (private reporting is not enabled for this repository): open a [detail-free security contact request](https://github.com/open201miles/clatcher-mcp/issues/new?title=Security%20contact%20request) that contains only the words "Security contact request" - no vulnerability details, logs, paths or data. A maintainer will then arrange a private channel.
+- There is currently no monitored security mailbox; please do not report by e-mail and never put vulnerability details into a public issue.
 
-We commit to acknowledging receipt within 48 hours, providing a structured vulnerability triage within 5 business days, and releasing an official patch or remediation within 30 calendar days for confirmed vulnerabilities (`INV-SLA-10`).
+We aim to acknowledge receipt within 48 hours, to provide a structured vulnerability triage within 5 business days, and to release an official patch or remediation within 30 calendar days for confirmed vulnerabilities (`INV-SLA-10`). These are best-effort maintainer targets, not a contractual guarantee.
 
 ### Supported Versions
 
@@ -108,10 +109,11 @@ Alle modifizierenden Werkzeuge erzwingen standardmäßig einen **Dry-Run-Modus**
 ### Schwachstellen melden
 
 Sollten Sie eine Sicherheitslücke oder unerwartetes Verhalten in `ellmos-clatcher-mcp` feststellen, melden Sie diese bitte verantwortungsvoll an:
-- **E-Mail**: [security@ellmos.ai](mailto:security@ellmos.ai), [security@open-bricks.org](mailto:security@open-bricks.org), [support@lukasgeiger.com](mailto:support@lukasgeiger.com) oder [lukas@open-bricks.org](mailto:lukas@open-bricks.org)
-- **GitHub**: [GitHub Security Advisories](https://github.com/open201miles/clatcher-mcp/security/advisories)
+- **GitHub**: [GitHub Security Advisories - Private Vulnerability Reporting](https://github.com/open201miles/clatcher-mcp/security/advisories/new)
+- **Ausweichweg, falls der Link oben kein Meldeformular zeigt** (private Meldungen sind für dieses Repository nicht aktiviert): eine [detailfreie Sicherheitskontakt-Anfrage](https://github.com/open201miles/clatcher-mcp/issues/new?title=Security%20contact%20request) eröffnen, die nur die Worte „Security contact request“ enthält - keine Schwachstellendetails, Logs, Pfade oder Daten. Ein Maintainer vereinbart dann einen vertraulichen Kanal.
+- Derzeit gibt es kein überwachtes Postfach für Sicherheitsmeldungen; bitte nicht per E-Mail melden und niemals Schwachstellendetails in ein öffentliches Issue schreiben.
 
-Wir bestätigen den Eingang von Sicherheitsmeldungen innerhalb von maximal 48 Stunden, liefern eine strukturierte Triage-Bewertung innerhalb von 5 Werktagen und stellen für bestätigte Sicherheitslücken innerhalb von 30 Kalendertagen eine offizielle Behebung oder einen Patch bereit (`INV-SLA-10`).
+Wir streben an, den Eingang von Sicherheitsmeldungen innerhalb von 48 Stunden zu bestätigen, innerhalb von 5 Werktagen eine strukturierte Triage-Bewertung zu liefern und für bestätigte Sicherheitslücken innerhalb von 30 Kalendertagen eine offizielle Behebung oder einen Patch bereitzustellen (`INV-SLA-10`). Dies sind Best-Effort-Ziele der Maintainer, keine vertragliche Zusage.
 
 ### Unterstützte Versionen
 

@@ -165,9 +165,18 @@ describe("metadata consistency", () => {
     expect(secDoc).toContain("Local-First");
     expect(secDoc).toContain("Non-Elevation");
     expect(secDoc).toContain("dry_run: true");
-    expect(secDoc).toContain("security@ellmos.ai");
-    expect(secDoc).toContain("support@lukasgeiger.com");
-    expect(secDoc).toContain("lukas@open-bricks.org");
+    for (const dead of ["@ellmos.ai", "@open-bricks.org", "@lukasgeiger.com"]) {
+      expect(secDoc).not.toContain(dead);
+    }
+    expect(secDoc).toContain("security/advisories/new");
+    // PVR is disabled for this repository: one detail-free issue fallback per language, no mailbox.
+    expect(secDoc.split("issues/new?title=Security%20contact%20request").length - 1).toBe(2);
+    expect(secDoc).toContain("best-effort maintainer targets");
+    expect(secDoc).toContain("Best-Effort-Ziele");
+    const contributingDoc = readRepoFile("CONTRIBUTING.md");
+    for (const dead of ["@ellmos.ai", "@open-bricks.org", "@lukasgeiger.com"]) {
+      expect(contributingDoc).not.toContain(dead);
+    }
     expect(secDoc).toContain("GitHub Security Advisories");
   });
 
@@ -272,7 +281,7 @@ describe("metadata consistency", () => {
 
     // Freshness
     expect(llmsDoc).toContain("Last-checked: 2026-10-08");
-    expect(secDoc).toContain("Zuletzt aktualisiert:** 2026-10-08");
+    expect(secDoc).toContain("Zuletzt aktualisiert:** 2026-12-14");
     expect(changelog).toContain("Repository Hygiene, Dependabot Actions Guard, Workflow Concurrency, Level 1 SBOM Re-Audit & Multi-Host Lock Defense (Pfad A) (2026-10-08)");
     expect(changelog).toContain("Repository Hygiene, Bilingual CONTRIBUTING Guidelines, Level 1 SBOM Re-Audit & Multi-Host Lock Defense (Pfad A) (2026-10-03)");
     expect(changelog).toContain("Discoverability, Showcase Design & Parity Audit (Pfad B) (2026-09-07)");
@@ -513,8 +522,8 @@ describe("metadata consistency", () => {
     const licensesDoc = readRepoFile("THIRD_PARTY_LICENSES.md");
     const textCompanion = readRepoFile("THIRD_PARTY_LICENSES.txt");
 
-    expect(secDoc).toContain("30 calendar days remediation SLA");
-    expect(secDoc).toContain("30 Kalendertage Behebungszusage");
+    expect(secDoc).toContain("30 calendar days remediation target");
+    expect(secDoc).toContain("30 Kalendertage Behebungsziel");
     expect(licensesDoc).toContain("Binding 30d Remediation SLA");
     expect(textCompanion).toContain("Binding 30d Remediation SLA");
     expect(textCompanion).toContain("30 calendar days remediation SLA");
