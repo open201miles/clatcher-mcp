@@ -472,7 +472,6 @@ Formal copyright notice and ecosystem attribution are codified in **[`NOTICE`](N
 - **Glama.ai Registry:** [`glama.json`](glama.json) manifest for Glama MCP ecosystem.
 - **LLM index:** [`llms.txt`](llms.txt) summarizes the tool surface for agents and registry crawlers.
 
-Primary search terms: `ellmos-clatcher-mcp`, `clatcher mcp`, `claude patcher`, `mcp json repair server`, `mcp encoding fix`, `model context protocol file repair`, `claude code utility tools`, `format conversion mcp tool`, `duplicate file detection mcp`, `batch rename mcp`, `checksum mcp`, `zip archive mcp`.
 
 ## Changelog
 
