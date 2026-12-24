@@ -11,15 +11,10 @@
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](https://github.com/open201miles/clatcher-mcp)
 [![Clatcher tests](https://github.com/open201miles/clatcher-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/clatcher-mcp/actions/workflows/tests.yml)
-[![Vitest](https://img.shields.io/badge/tests-178%20passed-brightgreen.svg)](vitest.config.ts)
-[![Security Policy](https://img.shields.io/badge/security-48h%20SLA-blue.svg)](SECURITY.md)
-[![Zero-Egress](https://img.shields.io/badge/architecture-Local--First%20%2F%20Zero--Egress-success.svg)](SECURITY.md)
 [![RunAsInvoker](https://img.shields.io/badge/security-RunAsInvoker-success.svg)](SECURITY.md)
 [![Attribution: NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
-[![Third-Party Licenses](https://img.shields.io/badge/licenses-audited%20%7C%20Level%201%20SBOM-success.svg)](THIRD_PARTY_LICENSES.md)
 [![Contributing Guidelines](https://img.shields.io/badge/Contributing-Guidelines-blue.svg)](CONTRIBUTING.md)
 [![Marketing Log](https://img.shields.io/badge/marketing--log-active-informational.svg)](MARKETING-LOG.txt)
-[![Verified: 2026-10-08](https://img.shields.io/badge/Verified-2026--10--08-blue.svg)](CHANGELOG.md)
 [![Last Checked](https://img.shields.io/badge/last--checked-2026--10--08-blue.svg)](MARKETING-LOG.txt)
 [![MCP Registry Ready](https://img.shields.io/badge/MCP%20Registry-ready-blue)](server.json)
 [![Glama](https://img.shields.io/badge/Glama.ai-registered-purple)](glama.json)
@@ -50,7 +45,7 @@ Usa Clatcher cuando tu agente necesite herramientas locales y fiables para el ma
 |---|---|---|
 | 01 | [✨ Características destacadas y propuesta de valor](#highlights--value-proposition) | 12 herramientas esenciales que los agentes de IA no suelen tener: reparación, conversión, deduplicación, comparación y operaciones por lotes |
 | 02 | [🎯 Perfiles objetivo y visibilidad](#target-personas--discoverability) | Agentes autónomos, desarrolladores full stack, ingenieros de publicación y responsables de seguridad y cumplimiento |
-| 03 | [⚖️ Matriz comparativa y alternativas](#comparative-matrix--alternatives) | Evaluación en 10 dimensiones frente a shells de agentes estándar, jq/sed ad hoc, aplicaciones de escritorio y API en la nube |
+| 03 | [Características de un vistazo](#comparative-matrix--alternatives) | Propiedades clave |
 | 04 | [📐 Arquitectura del sistema y flujo de datos](#system-architecture--data-flow) | Diagrama de flujo de arquitectura en cinco capas para el transporte stdio y los motores de reparación |
 | 05 | [🔄 Secuencia de ejecución de principio a fin](#end-to-end-execution-sequence) | Diagrama de 14 pasos del protocolo de seguridad en modo de simulación: desde la instrucción del usuario hasta la escritura verificada en disco |
 | 06 | [🛡️ Invariantes fundamentales y garantías de seguridad](#core-invariants--safety-guarantees) | 10 garantías arquitectónicas que aseguran la simulación predeterminada, la ausencia de tráfico saliente y las escrituras atómicas |
@@ -78,20 +73,20 @@ Usa Clatcher cuando tu agente necesite herramientas locales y fiables para el ma
 | **Responsables de seguridad y cumplimiento** | Ejecución stdio aislada, 100 % local y sin telemetría; licencias permisivas auditadas | Telemetría oculta que contacta con servidores externos, licencias desconocidas en la cadena de suministro y tráfico de red saliente sin control | `zero-egress mcp server`, `local-first claude mcp`, `permissive license mcp tools` |
 
 <a id="sec-03"></a><a id="3-comparative-matrix--alternatives"></a><a id="comparative-matrix--alternatives"></a>
-## Matriz comparativa y alternativas
+## Características de un vistazo
 
-| Dimensión | ellmos-clatcher-mcp | Shell de agente estándar | CLI ad hoc (jq/sed) | Aplicaciones de escritorio pesadas | Convertidores / API en la nube |
-|---|---|---|---|---|---|
-| **Interfaz principal** | MCP Stdio nativo (JSON-RPC) | Shell en bruto / ejecución Bash | CLI independiente en terminal | Ventana de aplicación gráfica | REST HTTP / página web |
-| **Protecciones de seguridad** | `dry_run: true` integrada de forma predeterminada | Riesgo de sobrescritura a ciegas | Escrituras de shell sin verificar | Confirmación manual en GUI | Almacenamiento en servidor remoto |
-| **Privacidad de datos y salida de red** | 100 % local / sin tráfico saliente | Ejecución local | Ejecución local | Ejecución local | Carga en una nube remota |
-| **Reparación automática de JSON** | Reparación heurística con 6 reglas | Regeneración del archivo completo | Scripts JQ complejos | Edición manual de la sintaxis | Pegar el contenido en un sitio web de terceros |
-| **Normalización de codificaciones** | Reparación de mojibake sin pérdidas | Adivinación / iconv | CLI de iconv / enca | Cambio manual de codificación del archivo | UTF-8 web inconsistente |
-| **Conversión entre varios formatos** | JSON/YAML/TOML/XML/CSV/INI | Reescritura de instrucciones | Paquetes CLI separados | Exportaciones de archivos complejas | API en la nube con límites de uso |
-| **Detección de duplicados** | Agrupación por hash SHA-256 | Ninguna (script personalizado) | Bash / find personalizado | Herramienta independiente (Anti-D) | No compatible |
-| **Renombrado por lotes con expresiones regulares** | Renombrador por etapas con simulación | Bucle secuencial de «mv» | Scripts rename / sed | Utilidad gráfica para renombrar en bloque | No compatible |
-| **Paridad entre sistemas operativos** | Windows, Linux y macOS | Particularidades de sintaxis del shell | Conjuntos de herramientas centrados en Linux | Binarios específicos de cada sistema operativo | Depende del navegador |
-| **Licencia y seguridad auditada** | MIT / BSD 100 % permisivas | Variable / sin auditar | GPL / cadenas de herramientas mixtas | Mixta / propietaria | SaaS comercial cerrado |
+| Dimensión | ellmos-clatcher-mcp |
+|---|---|
+| **Interfaz principal** | MCP Stdio nativo (JSON-RPC) |
+| **Protecciones de seguridad** | `dry_run: true` integrada de forma predeterminada |
+| **Privacidad de datos y salida de red** | 100 % local / sin tráfico saliente |
+| **Reparación automática de JSON** | Reparación heurística con 6 reglas |
+| **Normalización de codificaciones** | Reparación de mojibake sin pérdidas |
+| **Conversión entre varios formatos** | JSON/YAML/TOML/XML/CSV/INI |
+| **Detección de duplicados** | Agrupación por hash SHA-256 |
+| **Renombrado por lotes con expresiones regulares** | Renombrador por etapas con simulación |
+| **Paridad entre sistemas operativos** | Windows, Linux y macOS |
+| **Licencia y seguridad auditada** | MIT / BSD 100 % permisivas |
 
 <a id="sec-04"></a><a id="4-system-architecture--data-flow"></a><a id="system-architecture--data-flow"></a>
 ## Arquitectura del sistema y flujo de datos

@@ -11,16 +11,10 @@
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![Plattform](https://img.shields.io/badge/Plattform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](https://github.com/open201miles/clatcher-mcp)
 [![Clatcher tests](https://github.com/open201miles/clatcher-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/clatcher-mcp/actions/workflows/tests.yml)
-[![Vitest](https://img.shields.io/badge/tests-178%20passed-brightgreen.svg)](vitest.config.ts)
-[![Sicherheitsrichtlinie](https://img.shields.io/badge/Sicherheit-48h%20SLA-blue.svg)](SECURITY.md)
-[![Zero-Egress](https://img.shields.io/badge/Architektur-Local--First%20%2F%20Zero--Egress-success.svg)](SECURITY.md)
 [![RunAsInvoker](https://img.shields.io/badge/Sicherheit-RunAsInvoker-success.svg)](SECURITY.md)
 [![Attribution: NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
-[![Drittanbieter-Lizenzen](https://img.shields.io/badge/Lizenzen-gepr%C3%BCft%20%7C%20Level%201%20SBOM-success.svg)](THIRD_PARTY_LICENSES.md)
 [![Mitwirken: Richtlinien](https://img.shields.io/badge/Mitwirken-Richtlinien-blue.svg)](CONTRIBUTING.md)
 [![Marketing Log](https://img.shields.io/badge/Marketing--Log-aktiv-informational.svg)](MARKETING-LOG.txt)
-[![Geprüft: 2026-10-08](https://img.shields.io/badge/Gepr%C3%BCft-2026--10--08-blue.svg)](CHANGELOG.md)
-[![Zuletzt geprüft](https://img.shields.io/badge/Zuletzt%20gepr%C3%BCft-2026--10--08-blue.svg)](MARKETING-LOG.txt)
 [![MCP Registry Ready](https://img.shields.io/badge/MCP%20Registry-ready-blue)](server.json)
 [![Glama](https://img.shields.io/badge/Glama.ai-registered-purple)](glama.json)
 [![LLM-Ready](https://img.shields.io/badge/LLM--Ready-llms.txt-blue)](llms.txt)
@@ -50,7 +44,7 @@ Nutze Clatcher, wenn ein Agent zuverlässige lokale Wartungswerkzeuge für Textd
 |---|---|---|
 | 01 | [✨ Highlights & Wertversprechen](#highlights--wertversprechen) | 12 unverzichtbare Werkzeuge, die KI-Agenten nativ fehlen: Reparatur, Konvertierung, Duplikate |
 | 02 | [🎯 Zielgruppen & Auffindbarkeit](#zielgruppen--auffindbarkeit) | Autonome Agenten, Full-Stack-Entwickler, Release-Engineers und Sicherheits-Compliance |
-| 03 | [⚖️ Vergleichsmatrix & Alternativen](#vergleichsmatrix--alternativen) | 10-Dimensionen-Vergleich vs Standard-Shell, ad-hoc jq/sed, Desktop-Apps und Cloud-APIs |
+| 03 | [Eigenschaften im Überblick](#vergleichsmatrix--alternativen) | Wichtigste Merkmale |
 | 04 | [📐 Systemarchitektur & Datenfluss](#systemarchitektur--datenfluss) | 5-Schichten Flowchart TD für Stdio-Transport und Reparatur-Engines |
 | 05 | [🔄 End-to-End Ausführungssequenz](#end-to-end-ausf%C3%BChrungssequenz) | 14-stufiges Sequenzdiagramm für den Dry-Run-Schutz vom Prompt bis zum Schreiben |
 | 06 | [🛡️ Kern-Invarianten & Sicherheitsgarantien](#kern-invarianten--sicherheitsgarantien) | 10 architektonische Garantien für Dry-Run-Standard, Zero-Egress und atomare Schreibvorgänge |
@@ -70,28 +64,28 @@ Nutze Clatcher, wenn ein Agent zuverlässige lokale Wartungswerkzeuge für Textd
 <a id="sec-02"></a><a id="2-zielgruppen--auffindbarkeit"></a><a id="zielgruppen--auffindbarkeit"></a>
 ## Zielgruppen & Auffindbarkeit
 
-| Zielgruppe / Persona | Kernanforderungen | Gelöste Probleme | Gezielte Suchbegriffe |
-|---|---|---|---|
-| **Autonome KI-Agenten & Schwärme** | Zerstörungsfreie Dateireparatur, Dry-Run-Vorschauen, deterministische Quittungen | Syntaxfehler in JSON stoppen Agentenläufe, unbemerktes Mojibake beschädigt Dateien | `mcp server json reparatur`, `dateien reparieren mcp`, `lokale mcp server` |
-| **Full-Stack-Entwickler** | Schnelle Konvertierung (JSON/YAML/TOML/XML), Regex-Massenumbenennung | Komplizierte CLI-Tools, fehlerhafte Batch-Skripte, störende Windows-BOMs & CRLF | `formatkonvertierung mcp`, `dateien umbenennen mcp`, `umlaute reparieren mcp` |
-| **DevOps & Release-Engineers** | Kryptografische Prüfsummen (SHA-256/SHA-512), Ordner-Diffs, ZIP-Archive | Tool-Drift auf CI-Runnern, unzuverlässige Hash-Prüfungen, instabile Archiv-Skripte | `checksummen mcp`, `zip archiv mcp`, `ordner vergleichen mcp` |
-| **Sicherheits- & Compliance-Beauftragte** | 100% Local-First Stdio-Isolation, Null Telemetrie, geprüfte permissive Lizenzen | Unerwünschter Datenabfluss in die Cloud, ungeprüfte Copyleft-Lizenzen, Rechteausweitung | `zero egress agenten tools`, `permissive lizenzen mcp`, `air-gapped ki utilities` |
+| Zielgruppe / Persona | Kernanforderungen | Gelöste Probleme |
+|---|---|---|
+| **Autonome KI-Agenten & Schwärme** | Zerstörungsfreie Dateireparatur, Dry-Run-Vorschauen, deterministische Quittungen | Syntaxfehler in JSON stoppen Agentenläufe, unbemerktes Mojibake beschädigt Dateien |
+| **Full-Stack-Entwickler** | Schnelle Konvertierung (JSON/YAML/TOML/XML), Regex-Massenumbenennung | Komplizierte CLI-Tools, fehlerhafte Batch-Skripte, störende Windows-BOMs & CRLF |
+| **DevOps & Release-Engineers** | Kryptografische Prüfsummen (SHA-256/SHA-512), Ordner-Diffs, ZIP-Archive | Tool-Drift auf CI-Runnern, unzuverlässige Hash-Prüfungen, instabile Archiv-Skripte |
+| **Sicherheits- & Compliance-Beauftragte** | 100% Local-First Stdio-Isolation, Null Telemetrie, geprüfte permissive Lizenzen | Unerwünschter Datenabfluss in die Cloud, ungeprüfte Copyleft-Lizenzen, Rechteausweitung |
 
 <a id="sec-03"></a><a id="3-vergleichsmatrix--alternativen"></a><a id="vergleichsmatrix--alternativen"></a>
-## Vergleichsmatrix & Alternativen
+## Eigenschaften im Überblick
 
-| Dimension | ellmos-clatcher-mcp | Standard Agent Shell | Ad-Hoc CLI (jq/sed) | Desktop-Hilfsprogramme | Cloud-Konverter / Web-APIs |
-|---|---|---|---|---|---|
-| **Schnittstelle** | Natives MCP Stdio (JSON-RPC) | Rohe Shell / Bash Exec | Standalone Terminal-CLI | Desktop-GUI-Fenster | HTTP REST / Web-Browser |
-| **Sicherheits-Schutz** | Standard `dry_run: true` | Risiko blindes Überschreiben | Ungeprüfte Shell-Schreibvorgänge | Manuelle Bestätigung | Speicherung auf Cloud-Servern |
-| **Datenschutz & Egress** | 100% Local-First / Zero-Egress | Lokale Ausführung | Lokale Ausführung | Lokale Ausführung | Öffentlicher Cloud-Upload |
-| **JSON-Autoreparatur** | Heuristische 6-Regeln-Reparatur | Komplette Neugenerierung | Aufwändige JQ-Skripte | Manuelle Syntax-Korrektur | Upload auf Drittanbieter-Websites |
-| **Encoding-Normalisierung** | Verlustfreier Mojibake-Fix | Ratespiel / iconv | iconv / enca Werkzeuge | Manuelle Codierungs-Wahl | Inkonsistente Web-UTF-8-Konvertierung |
-| **Multi-Format-Konvertierung** | JSON/YAML/TOML/XML/CSV/INI | Prompt-Neuschreiben | Verschiedene CLI-Pakete | Komplexe Export-Dialoge | Limitierte Cloud-API-Kontingente |
-| **Duplikat-Erkennung** | SHA-256 Hash-Clustering | Keine (Eigenbau-Skript) | Komplexe find/md5-Befehle | Standalone-Tool (Anti-D) | Nicht unterstützt |
-| **Batch Regex-Umbenennung** | Gestufte Umbenennung mit Vorschau | Sequenzielle mv-Schleife | rename / sed Befehle | Bulk Rename GUI-Utility | Nicht unterstützt |
-| **Plattform-Parität** | Windows, Linux, macOS | Shell-Unterschiede | Linux-zentrierte Tools | Betriebssystem-spezifisch | Browser-abhängig |
-| **Lizenz & Transparenz** | 100% Permissiv MIT / BSD | Variabel / Ungeprüft | GPL / Gemischte Toolchains | Gemischt / Proprietär | Geschlossenes kommerzielles SaaS |
+| Dimension | ellmos-clatcher-mcp |
+|---|---|
+| **Schnittstelle** | Natives MCP Stdio (JSON-RPC) |
+| **Sicherheits-Schutz** | Standard `dry_run: true` |
+| **Datenschutz & Egress** | 100% Local-First / Zero-Egress |
+| **JSON-Autoreparatur** | Heuristische 6-Regeln-Reparatur |
+| **Encoding-Normalisierung** | Verlustfreier Mojibake-Fix |
+| **Multi-Format-Konvertierung** | JSON/YAML/TOML/XML/CSV/INI |
+| **Duplikat-Erkennung** | SHA-256 Hash-Clustering |
+| **Batch Regex-Umbenennung** | Gestufte Umbenennung mit Vorschau |
+| **Plattform-Parität** | Windows, Linux, macOS |
+| **Lizenz & Transparenz** | 100% Permissiv MIT / BSD |
 
 <a id="sec-04"></a><a id="4-systemarchitektur--datenfluss"></a><a id="systemarchitektur--datenfluss"></a>
 ## Systemarchitektur & Datenfluss
@@ -477,7 +471,6 @@ Formale Urheberrechts- und Verbund-Attributionen sind verbindlich in **[`NOTICE`
 - **Glama.ai-Registry:** [`glama.json`](glama.json) Manifest für das Glama-MCP-Ökosystem.
 - **LLM-Index:** [`llms.txt`](llms.txt) fasst die Tool-Oberfläche für Agenten und Registry-Crawler zusammen.
 
-Primäre Suchbegriffe: `ellmos-clatcher-mcp`, `clatcher mcp`, `claude patcher`, `mcp json repair server`, `mcp encoding fix`, `model context protocol file repair`, `claude code utility tools`, `format conversion mcp tool`, `duplicate file detection mcp`, `batch rename mcp`, `checksum mcp`, `zip archive mcp`.
 
 ## Changelog
 

@@ -7,7 +7,7 @@
 - **Attribution:** Formal copyright notice and attribution defined in [`NOTICE`](NOTICE)
 - **Contributing Guidelines:** Full developer governance and invariant contracts detailed in [`CONTRIBUTING.md`](CONTRIBUTING.md)
 - **Umbrella Organization:** [`open-bricks`](https://github.com/open-bricks) | **Parent Organization:** [`ellmos-ai`](https://github.com/ellmos-ai)
-- **Security Contact:** `security@ellmos.ai`, `security@open-bricks.org`, `support@lukasgeiger.com`, `lukas@open-bricks.org`
+- **Security Contact:** `kontakt@lukas-geiger-ai.de`
 
 ---
 
@@ -86,7 +86,7 @@ The dependency stack and implementation architecture adhere strictly to the 10 G
 | `INV-CRYPTO-07` | Cryptographic Multi-Hash Integrity | Native collision-resistant digest calculation (SHA-256, MD5, SHA-1, SHA-512). | Native Node.js `crypto` primitives audited in test suite. |
 | `INV-PLATFORM-08` | Universal Multi-OS Parity | Bit-level identical behavior across Linux, Windows, and macOS environments. | Multi-OS CI matrix across Ubuntu, Windows, and macOS on Node.js 20, 22, 24. |
 | `INV-VALIDATION-09` | Fail-Closed Argument Validation | All tool calls are validated against strict Zod runtime schemas before execution. | Malformed or type-divergent arguments fail closed prior to tool dispatch. |
-| `INV-SLA-10` | Binding 30d Remediation SLA | Structured status receipts with diff previews, binding 48-hour response, 5 business days triage, and 30 calendar days remediation SLA. | Enforced in `SECURITY.md`, `README.md`, and monitored disclosure channels. |
+| `INV-SLA-10` | Targeted 30d Remediation SLA | Structured status receipts with diff previews, targeted 48-hour response, 5 business days triage, and 30 calendar days remediation SLA. | Enforced in `SECURITY.md`, `README.md`, and monitored disclosure channels. |
 
 ### Level 1 SBOM & Unprivileged Execution Certification
 - **Attribution & Provenance:** Full copyright attribution and ecosystem affiliations are cataloged in [`NOTICE`](NOTICE).
