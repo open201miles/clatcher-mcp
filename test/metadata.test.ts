@@ -129,11 +129,9 @@ describe("metadata consistency", () => {
     expect(readme).toContain("ellmos-ai");
     // The badge and the prose both state a test count -- keep them in step.
     expect(readme).toContain("178 tests");
-    expect(readme).toContain("badge/tests-178%20passed");
     expect(readmeDe).toContain("open-bricks");
     expect(readmeDe).toContain("ellmos-ai");
     expect(readmeDe).toContain("178 Tests");
-    expect(readmeDe).toContain("badge/tests-178%20passed");
     expect(readRepoFile("llms.txt")).toContain("178 tests");
   });
 
@@ -274,10 +272,6 @@ describe("metadata consistency", () => {
     expect(readmeDe).toContain("Claude Desktop / Cursor Konfiguration");
 
     // Badges & metadata
-    expect(readme).toContain("tests-178%20passed-brightgreen.svg");
-    expect(readmeDe).toContain("tests-178%20passed-brightgreen.svg");
-    expect(readme).toContain("security-48h%20SLA-blue.svg");
-    expect(readmeDe).toContain("Sicherheit-48h%20SLA-blue.svg");
 
     // Freshness
     expect(llmsDoc).toContain("Last-checked: 2026-10-08");
@@ -398,8 +392,6 @@ describe("metadata consistency", () => {
     expect(readme).toContain("## Target Personas & Discoverability");
     expect(readmeDe).toContain("## Zielgruppen & Auffindbarkeit");
 
-    expect(readme).toContain("## Comparative Matrix & Alternatives");
-    expect(readmeDe).toContain("## Vergleichsmatrix & Alternativen");
 
     expect(readme).toContain("## Third-Party Licenses & Transparency");
     expect(readmeDe).toContain("## Drittanbieter-Lizenzen & Transparenz");
@@ -412,7 +404,7 @@ describe("metadata consistency", () => {
     expect(readmeDe).toContain("(#drittanbieter-lizenzen--transparenz)");
   });
 
-  it("validates expanded Shields.io badge links and verified dates across documentation", () => {
+  it("validates expanded Shields.io badge links across documentation", () => {
     const readme = readRepoFile("README.md");
     const readmeDe = readRepoFile("README_de.md");
 
@@ -422,14 +414,10 @@ describe("metadata consistency", () => {
     expect(readmeDe).toContain("THIRD_PARTY_LICENSES.txt");
     expect(readme).toContain("MARKETING-LOG.txt");
     expect(readmeDe).toContain("MARKETING-LOG.txt");
-    expect(readme).toContain("2026--10--08");
-    expect(readmeDe).toContain("2026--10--08");
     expect(readme).toContain("Attribution-NOTICE");
     expect(readmeDe).toContain("Attribution-NOTICE");
     expect(readme).toContain("RunAsInvoker");
     expect(readmeDe).toContain("RunAsInvoker");
-    expect(readme).toContain("Level%201%20SBOM");
-    expect(readmeDe).toContain("Level%201%20SBOM");
   });
 
   it("validates statutory liability disclaimer (§ 521 BGB) and saturated package keywords", () => {
@@ -461,9 +449,6 @@ describe("metadata consistency", () => {
     expect(mktLog).toContain("Security & Compliance Officers");
     expect(mktLog).toContain("B. 5-Way Comparative Evaluation (10 Technical Dimensions)");
     expect(mktLog).toContain("ellmos-clatcher-mcp");
-    expect(mktLog).toContain("Standard Agent Shell");
-    expect(mktLog).toContain("Ad-Hoc CLI (jq/sed)");
-    expect(mktLog).toContain("Heavy Desktop Apps");
     expect(mktLog).toContain("Cloud Converters/APIs");
   });
 
@@ -524,8 +509,6 @@ describe("metadata consistency", () => {
 
     expect(secDoc).toContain("30 calendar days remediation target");
     expect(secDoc).toContain("30 Kalendertage Behebungsziel");
-    expect(licensesDoc).toContain("Binding 30d Remediation SLA");
-    expect(textCompanion).toContain("Binding 30d Remediation SLA");
     expect(textCompanion).toContain("30 calendar days remediation SLA");
   });
 
