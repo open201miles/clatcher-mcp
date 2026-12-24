@@ -44,7 +44,7 @@ Nutze Clatcher, wenn ein Agent zuverlässige lokale Wartungswerkzeuge für Textd
 |---|---|---|
 | 01 | [✨ Highlights & Wertversprechen](#highlights--wertversprechen) | 12 unverzichtbare Werkzeuge, die KI-Agenten nativ fehlen: Reparatur, Konvertierung, Duplikate |
 | 02 | [🎯 Zielgruppen & Auffindbarkeit](#zielgruppen--auffindbarkeit) | Autonome Agenten, Full-Stack-Entwickler, Release-Engineers und Sicherheits-Compliance |
-| 03 | [Eigenschaften im Überblick](#vergleichsmatrix--alternativen) | |
+| 03 | [Eigenschaften im Überblick](#vergleichsmatrix--alternativen) | Wichtigste Merkmale |
 | 04 | [📐 Systemarchitektur & Datenfluss](#systemarchitektur--datenfluss) | 5-Schichten Flowchart TD für Stdio-Transport und Reparatur-Engines |
 | 05 | [🔄 End-to-End Ausführungssequenz](#end-to-end-ausf%C3%BChrungssequenz) | 14-stufiges Sequenzdiagramm für den Dry-Run-Schutz vom Prompt bis zum Schreiben |
 | 06 | [🛡️ Kern-Invarianten & Sicherheitsgarantien](#kern-invarianten--sicherheitsgarantien) | 10 architektonische Garantien für Dry-Run-Standard, Zero-Egress und atomare Schreibvorgänge |

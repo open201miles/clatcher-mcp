@@ -45,7 +45,7 @@ Usa Clatcher cuando tu agente necesite herramientas locales y fiables para el ma
 |---|---|---|
 | 01 | [✨ Características destacadas y propuesta de valor](#highlights--value-proposition) | 12 herramientas esenciales que los agentes de IA no suelen tener: reparación, conversión, deduplicación, comparación y operaciones por lotes |
 | 02 | [🎯 Perfiles objetivo y visibilidad](#target-personas--discoverability) | Agentes autónomos, desarrolladores full stack, ingenieros de publicación y responsables de seguridad y cumplimiento |
-| 03 | [Características de un vistazo](#comparative-matrix--alternatives) | Evaluación en 10 dimensiones frente a shells de agentes estándar, jq/sed ad hoc, aplicaciones de escritorio y API en la nube |
+| 03 | [Características de un vistazo](#comparative-matrix--alternatives) | Propiedades clave |
 | 04 | [📐 Arquitectura del sistema y flujo de datos](#system-architecture--data-flow) | Diagrama de flujo de arquitectura en cinco capas para el transporte stdio y los motores de reparación |
 | 05 | [🔄 Secuencia de ejecución de principio a fin](#end-to-end-execution-sequence) | Diagrama de 14 pasos del protocolo de seguridad en modo de simulación: desde la instrucción del usuario hasta la escritura verificada en disco |
 | 06 | [🛡️ Invariantes fundamentales y garantías de seguridad](#core-invariants--safety-guarantees) | 10 garantías arquitectónicas que aseguran la simulación predeterminada, la ausencia de tráfico saliente y las escrituras atómicas |
