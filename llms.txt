@@ -15,7 +15,6 @@ All destructive tools default to dry-run mode -- writes require explicit `dry_ru
 - [NOTICE](https://github.com/open201miles/clatcher-mcp/blob/main/NOTICE): Formal copyright attribution (Lukas Geiger, ellmos-ai, open-bricks)
 - [THIRD_PARTY_LICENSES.md](https://github.com/open201miles/clatcher-mcp/blob/main/THIRD_PARTY_LICENSES.md): Audited permissive dependencies (100% MIT/BSD/Apache, 0 AGPL, Level 1 SBOM)
 - [THIRD_PARTY_LICENSES.txt](https://github.com/open201miles/clatcher-mcp/blob/main/THIRD_PARTY_LICENSES.txt): Level 1 SBOM plain-text companion and runtime invariants
-- [MARKETING-LOG.txt](https://github.com/open201miles/clatcher-mcp/blob/main/MARKETING-LOG.txt): Personas, comparative matrix & 10 runtime invariants
 - [SECURITY.md](https://github.com/open201miles/clatcher-mcp/blob/main/SECURITY.md): Bilingual security policy, local-first & dry-run invariants, § 521 BGB disclaimer
 - [CHANGELOG.md](https://github.com/open201miles/clatcher-mcp/blob/main/CHANGELOG.md): Release notes and evolution history
 - [server.json](https://github.com/open201miles/clatcher-mcp/blob/main/server.json): MCP Registry metadata for `io.github.ellmos-ai/ellmos-clatcher-mcp`
@@ -55,9 +54,5 @@ All destructive tools default to dry-run mode -- writes require explicit `dry_ru
 - Windows users dealing with cp1252 encoding artifacts, BOM issues, and German umlaut Mojibake.
 - CI pipelines and automation workflows that need checksums, format conversion (JSON/YAML/TOML/XML/CSV/INI), or duplicate detection as agent tools.
 - Anyone using the ellmos MCP family (FileCommander for filesystem ops, CodeCommander for code intelligence) who needs the file repair and utility tier.
-
-## Search phrases
-
-mcp server json repair; mcp json repair server; fix encoding mcp; mcp encoding fix; format conversion mcp tool; claude code utility tools; cursor mcp utility tools; duplicate file detection mcp; batch rename mcp; checksum mcp; zip archive mcp; fix umlauts mcp; ellmos-clatcher-mcp; clatcher mcp; claude patcher; model context protocol file repair; json fix trailing commas; bom removal mcp; regex batch rename agent; folder diff mcp.
 
 ## Last-checked: 2026-10-08

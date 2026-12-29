@@ -115,3 +115,6 @@ wheelhouse/
 *.swp
 *~
 *.log
+
+# Local-only working notes
+/MARKETING-LOG.txt
