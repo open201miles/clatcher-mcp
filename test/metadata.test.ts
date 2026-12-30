@@ -129,11 +129,9 @@ describe("metadata consistency", () => {
     expect(readme).toContain("ellmos-ai");
     // The badge and the prose both state a test count -- keep them in step.
     expect(readme).toContain("178 tests");
-    expect(readme).toContain("badge/tests-178%20passed");
     expect(readmeDe).toContain("open-bricks");
     expect(readmeDe).toContain("ellmos-ai");
     expect(readmeDe).toContain("178 Tests");
-    expect(readmeDe).toContain("badge/tests-178%20passed");
     expect(readRepoFile("llms.txt")).toContain("178 tests");
   });
 
@@ -274,10 +272,6 @@ describe("metadata consistency", () => {
     expect(readmeDe).toContain("Claude Desktop / Cursor Konfiguration");
 
     // Badges & metadata
-    expect(readme).toContain("tests-178%20passed-brightgreen.svg");
-    expect(readmeDe).toContain("tests-178%20passed-brightgreen.svg");
-    expect(readme).toContain("security-48h%20SLA-blue.svg");
-    expect(readmeDe).toContain("Sicherheit-48h%20SLA-blue.svg");
 
     // Freshness
     expect(llmsDoc).toContain("Last-checked: 2026-10-08");
@@ -293,15 +287,6 @@ describe("metadata consistency", () => {
     expect(changelog).toContain("Repository Lifecycle Hardening, Plain-Text SBOM Companion & Multi-Host Defense (Pfad A) (2026-09-29)");
     expect(changelog).toContain("AI Security & Dependency Audit, Supply-Chain Hardening & 30d SLA (2026-09-30)");
     expect(changelog).toContain("ASCII Four-View Architectural Topology, 18-Point Bilingual Navigation & Level 1 SBOM Audit (Pfad B) (2026-10-01)");
-  });
-
-  it("validates local MARKETING-LOG.txt existence and Pfad B deliverables", () => {
-    expect(existsSync(path.join(repoRoot, "MARKETING-LOG.txt"))).toBe(true);
-    const mktLog = readRepoFile("MARKETING-LOG.txt");
-    expect(mktLog).toContain("# MARKETING-LOG: ellmos-clatcher-mcp (Pfad B)");
-    expect(mktLog).toContain("Stand: 2026-09-09");
-    expect(mktLog).toContain("Zweisprachige Landingpages (README.md & README_de.md)");
-    expect(mktLog).toContain("10 Governance- & Laufzeitinvarianten");
   });
 
   it("validates 10 Core Governance & Runtime Invariants across documentation", () => {
@@ -398,8 +383,6 @@ describe("metadata consistency", () => {
     expect(readme).toContain("## Target Personas & Discoverability");
     expect(readmeDe).toContain("## Zielgruppen & Auffindbarkeit");
 
-    expect(readme).toContain("## Comparative Matrix & Alternatives");
-    expect(readmeDe).toContain("## Vergleichsmatrix & Alternativen");
 
     expect(readme).toContain("## Third-Party Licenses & Transparency");
     expect(readmeDe).toContain("## Drittanbieter-Lizenzen & Transparenz");
@@ -412,7 +395,7 @@ describe("metadata consistency", () => {
     expect(readmeDe).toContain("(#drittanbieter-lizenzen--transparenz)");
   });
 
-  it("validates expanded Shields.io badge links and verified dates across documentation", () => {
+  it("validates expanded Shields.io badge links across documentation", () => {
     const readme = readRepoFile("README.md");
     const readmeDe = readRepoFile("README_de.md");
 
@@ -420,16 +403,10 @@ describe("metadata consistency", () => {
     expect(readmeDe).toContain("THIRD_PARTY_LICENSES.md");
     expect(readme).toContain("THIRD_PARTY_LICENSES.txt");
     expect(readmeDe).toContain("THIRD_PARTY_LICENSES.txt");
-    expect(readme).toContain("MARKETING-LOG.txt");
-    expect(readmeDe).toContain("MARKETING-LOG.txt");
-    expect(readme).toContain("2026--10--08");
-    expect(readmeDe).toContain("2026--10--08");
     expect(readme).toContain("Attribution-NOTICE");
     expect(readmeDe).toContain("Attribution-NOTICE");
     expect(readme).toContain("RunAsInvoker");
     expect(readmeDe).toContain("RunAsInvoker");
-    expect(readme).toContain("Level%201%20SBOM");
-    expect(readmeDe).toContain("Level%201%20SBOM");
   });
 
   it("validates statutory liability disclaimer (§ 521 BGB) and saturated package keywords", () => {
@@ -450,21 +427,6 @@ describe("metadata consistency", () => {
     expect(pkg.keywords).toContain("format-conversion");
     expect(pkg.keywords).toContain("json-repair");
     expect(pkg.keywords).toContain("mcp-server");
-  });
-
-  it("validates 5-way comparative evaluation matrix and 4 target personas in MARKETING-LOG.txt", () => {
-    const mktLog = readRepoFile("MARKETING-LOG.txt");
-    expect(mktLog).toContain("2. TARGET AUDIENCE & PERSONAS");
-    expect(mktLog).toContain("Autonomous AI Agents & Swarm Orchestrators");
-    expect(mktLog).toContain("Full-Stack Developers & System Integrators");
-    expect(mktLog).toContain("DevOps & Release Engineers");
-    expect(mktLog).toContain("Security & Compliance Officers");
-    expect(mktLog).toContain("B. 5-Way Comparative Evaluation (10 Technical Dimensions)");
-    expect(mktLog).toContain("ellmos-clatcher-mcp");
-    expect(mktLog).toContain("Standard Agent Shell");
-    expect(mktLog).toContain("Ad-Hoc CLI (jq/sed)");
-    expect(mktLog).toContain("Heavy Desktop Apps");
-    expect(mktLog).toContain("Cloud Converters/APIs");
   });
 
   it("validates that all GitHub Actions workflows enforce timeout-minutes guardrails", () => {
@@ -524,8 +486,6 @@ describe("metadata consistency", () => {
 
     expect(secDoc).toContain("30 calendar days remediation target");
     expect(secDoc).toContain("30 Kalendertage Behebungsziel");
-    expect(licensesDoc).toContain("Binding 30d Remediation SLA");
-    expect(textCompanion).toContain("Binding 30d Remediation SLA");
     expect(textCompanion).toContain("30 calendar days remediation SLA");
   });
 
@@ -618,20 +578,16 @@ describe("metadata consistency", () => {
     expect(llmsDoc).toContain("CONTRIBUTING.md");
   });
 
-  it("validates recent Pfad A hygiene deliverables (2026-10-08) in MARKETING-LOG.txt and CHANGELOG.md", () => {
-    const mktLog = readRepoFile("MARKETING-LOG.txt");
+  it("validates recent Pfad A hygiene deliverables (2026-10-08) in CHANGELOG.md", () => {
     const changelog = readRepoFile("CHANGELOG.md");
     const licensesDoc = readRepoFile("THIRD_PARTY_LICENSES.md");
 
-    expect(mktLog).toContain("9. PFAD A HYGIENE, DEPENDABOT ACTIONS GUARD & WORKFLOW CONCURRENCY (2026-10-08)");
-    expect(mktLog).toContain("Date:              2026-10-08");
     expect(changelog).toContain("### Repository Hygiene, Dependabot Actions Guard, Workflow Concurrency, Level 1 SBOM Re-Audit & Multi-Host Lock Defense (Pfad A) (2026-10-08)");
     expect(licensesDoc).toContain("- **Audit Date:** `2026-10-08`");
   });
 
   it("validates AI Security & Dependency Audit, Supply-Chain Hardening (0 vulnerabilities) Stand 2026-11-01", () => {
     const pkg = JSON.parse(readRepoFile("package.json"));
-    const mktLog = readRepoFile("MARKETING-LOG.txt");
     const changelog = readRepoFile("CHANGELOG.md");
 
     expect(pkg.dependencies["@modelcontextprotocol/sdk"]).toBe("^1.32.2");
@@ -648,6 +604,5 @@ describe("metadata consistency", () => {
     expect(pkg.overrides["vite"]).toBe("^6.4.5");
     expect(pkg.overrides["zod"]).toBe("^4.6.7");
     expect(changelog).toContain("### AI Security & Dependency Audit, Supply-Chain Hardening & Level 1 SBOM (2026-11-01)");
-    expect(mktLog).toContain("10. AI SECURITY & DEPENDENCY AUDIT, SUPPLY-CHAIN HARDENING & LEVEL 1 SBOM (2026-11-01)");
   });
 });

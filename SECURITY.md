@@ -1,5 +1,9 @@
 # Security Policy / Sicherheitsrichtlinie
 
+> **Response times:** This is a small open-source project. All response times named in this repository are goals, not commitments.
+>
+> **Antwortzeiten:** Dies ist ein kleines Open-Source-Projekt. Alle in diesem Repository genannten Antwortzeiten sind Ziele, keine Zusagen.
+
 [English](#english) | [Deutsch](#deutsch)
 
 > **Last Updated / Zuletzt aktualisiert:** 2026-12-14 | **Response targets (best effort):** 48 hours acknowledgment, 5 business days triage, 30 calendar days remediation target / **Reaktionsziele (Best Effort):** 48 Stunden Eingangsbestätigung, 5 Werktage Triage, 30 Kalendertage Behebungsziel

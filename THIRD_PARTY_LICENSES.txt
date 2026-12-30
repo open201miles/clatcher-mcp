@@ -63,6 +63,6 @@ All 10 architectural and runtime governance invariants are confirmed:
 - INV-CRYPTO-07: Cryptographic Multi-Hash Integrity (Native collision-resistant digest calculation SHA-256, MD5, SHA-1, SHA-512)
 - INV-PLATFORM-08: Universal Multi-OS Parity (Bit-level identical behavior across Linux, Windows, and macOS environments)
 - INV-VALIDATION-09: Fail-Closed Argument Validation (All tool calls are validated against strict Zod runtime schemas before execution)
-- INV-SLA-10: Binding 30d Remediation SLA (Structured status receipts with diff previews, binding 48-hour response, 5 business days triage, and 30 calendar days remediation SLA)
+- INV-SLA-10: Targeted 30d Remediation SLA (Structured status receipts with diff previews, targeted 48-hour response, 5 business days triage, and 30 calendar days remediation SLA)
 
 Refer to `THIRD_PARTY_LICENSES.md` and `CONTRIBUTING.md` for full cross-reference matrix and component analyses.
